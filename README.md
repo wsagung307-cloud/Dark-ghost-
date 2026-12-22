@@ -1,0 +1,2 @@
+# Dark-ghost-
+Apk bug
